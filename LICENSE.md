@@ -1,7 +1,7 @@
 ﻿Gravit Bookmarks
 Licence du logiciel · Freeware propriétaire
 
-© 2026 Sébastien Drouin. Tous droits réservés.
+2026 Sébastien Drouin. Tous droits réservés.
 Conception et édition · Sébastien Drouin
 
 Sébastien Drouin autorise l’installation et l’utilisation gratuites des
