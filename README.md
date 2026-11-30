@@ -10,7 +10,7 @@ Le résultat ? Un véritable petit univers graphique, directement intégré à v
 
 ![Gravit Bookmarks en situation sur le bureau Windows](./Gravit-Bookmarks-EnSituation.jpg)
 
-[Télécharger la dernière version de Gravit Bookmarks pour Windows x64](https://raw.githubusercontent.com/srdrouin/gravitbookmarks/main/release/Gravit-Bookmarks-Setup-x64.exe) · [Historique des versions](https://github.com/srdrouin/gravitbookmarks/releases)
+[Télécharger la dernière version de Gravit Bookmarks pour Windows x64](https://github.com/srdrouin/gravitbookmarks/releases/latest/download/Gravit-Bookmarks-Setup-x64.exe) · [Historique des versions](https://github.com/srdrouin/gravitbookmarks/releases)
 
 ## Principales fonctionnalités
 
@@ -53,7 +53,7 @@ Une planète dont l'apparence vous convient peut être conservée. Vous pouvez �
 
 ## Installation
 
-Gravit Bookmarks est compatible avec **Windows 10 et Windows 11 (64 bits)**. Téléchargez l'installateur depuis le dossier [release](release) et lancez-le.
+Gravit Bookmarks est compatible avec **Windows 10 et Windows 11 (64 bits)**. Téléchargez l'installateur depuis la dernière Release GitHub et lancez-le.
 
 L'installation s'effectue dans le compte Windows de l'utilisateur. Gravit peut ainsi démarrer automatiquement à l'ouverture de la session, avec son icône disponible dans la zone de notification.
 
