@@ -4,13 +4,13 @@
 
 Gravit Bookmarks est un utilitaire gratuit pour Windows qui transforme vos favoris web et vos raccourcis de bureau en petites planètes personnalisables. Le projet est né d'une idée simple : pourquoi se contenter des traditionnelles icônes Windows lorsqu'on pourrait donner un peu de personnalité à son bureau ?
 
-Chaque planète possède sa propre apparence, composée à partir d'un système graphique procédural : couleurs, textures, reliefs, anneaux, bandes gazeuses et petits satellites se combinent pour produire une multitude de variations. Le résultat ? Un véritable petit univers graphique, directement intégré à votre environnement de travail.
+Chaque planète possède sa propre apparence, composée à partir d'un système graphique procédural : couleurs, textures, reliefs, anneaux, bandes gazeuses et petits satellites se combinent pour produire une multitude de variations. Les planètes web ouvrent vos sites favoris, tandis que les raccourcis Windows personnalisés conservent leur fonctionnement habituel dans l'Explorateur.
+
+Le résultat ? Un véritable petit univers graphique, directement intégré à votre environnement de travail. 
 
 ![Gravit Bookmarks en situation sur le bureau Windows](./Gravit-Bookmarks-EnSituation.jpg)
 
-**[Télécharger la dernière version de Gravit Bookmarks pour Windows x64](https://github.com/srdrouin/gravitbookmarks/releases/latest/download/Gravit-Bookmarks-Setup-x64.exe)** · [Historique des versions](https://github.com/srdrouin/gravitbookmarks/releases)
-
-Gravit Bookmarks conserve cependant l'essentiel : **un raccourci reste un raccourci**. Les planètes web ouvrent vos sites favoris, tandis que les raccourcis Windows personnalisés conservent leur fonctionnement habituel dans l'Explorateur.
+[Télécharger la dernière version de Gravit Bookmarks pour Windows x64](https://github.com/srdrouin/gravitbookmarks/releases/latest/download/Gravit-Bookmarks-Setup-x64.exe) · [Historique des versions](https://github.com/srdrouin/gravitbookmarks/releases)
 
 ## Principales fonctionnalités
 
