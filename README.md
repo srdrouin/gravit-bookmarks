@@ -10,7 +10,7 @@ Le résultat ? Un véritable petit univers graphique, directement intégré à v
 
 ![Gravit Bookmarks en situation sur le bureau Windows](./Gravit-Bookmarks-EnSituation.jpg)
 
-[Télécharger la dernière version de Gravit Bookmarks pour Windows x64](https://github.com/srdrouin/gravitbookmarks/releases/latest/download/Gravit-Bookmarks-Setup-x64.exe) · [Historique des versions](https://github.com/srdrouin/gravitbookmarks/releases)
+[Télécharger la dernière version de Gravit Bookmarks pour Windows x64](https://github.com/srdrouin/gravit-bookmarks/releases/latest/download/Gravit-Bookmarks-Setup-x64.exe) · [Historique des versions](https://github.com/srdrouin/gravit-bookmarks/releases)
 
 ## Principales fonctionnalités
 
@@ -26,6 +26,15 @@ Le résultat ? Un véritable petit univers graphique, directement intégré à v
 - **Import et export de configuration** pour sauvegarder vos favoris et préférences.
 - **Intégration discrète à Windows** grâce à la zone de notification.
 - **Application gratuite**, sans publicité, abonnement ni compte utilisateur.
+
+### Nouveautés de la version 2.3.0
+
+Gravit Bookmarks offre désormais davantage de liberté dans la gestion des raccourcis Windows :
+
+- **Édition des raccourcis** : modification directe du nom, de la cible, du dossier de travail et des arguments depuis Gravit.
+- **Réassociation simplifiée** : possibilité de personnaliser un raccourci remplacé ou modifié sans être bloqué par son ancienne identité.
+- **Réinitialisation individuelle** : remise à zéro des informations conservées par Gravit pour un raccourci, sans supprimer le fichier Windows.
+- **Gestion améliorée des conflits** : davantage de contrôle pour l'utilisateur, tout en préservant les mécanismes de sauvegarde et de restauration.
 
 ## Un univers sur votre bureau
 
